@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--For phone display-->
+  <title>Ryan Leotti and Stephanie Ha | Portfolio</title>
+
+  <!--Linking css and js-->
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+
+</head>
+
+<body id="page">
+
+  <header>
+    <!--Creating navigation links for the site-->
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">Team Awesomecats</a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!--Setting up the button to access dark mode-->
+      <button id="theme-button" type="button">
+        Dark mode
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <!--Home Section-->
+    <section id="home">
+      <p class="studentprofile">UMass Boston . Student Portfolio</p>
+
+      <h1>Team Awesomecats</h1>
+
+      <p class="intro">
+        We are information technology students developing skills in
+        web development, programming, and databases.
+      </p>
+
+        <!--I wanted 2 circles at the top of the page with our photos, so I used chatGPT to help with this. It also helped in the css 
+        page to make the circles.-->
+      <div class="profiles">
+        <figure>
+          <img
+            src="images/ryan-profile.jpg"
+            alt="Portrait of Ryan Leotti"
+            width="180"
+            height="180"
+          >
+          <p><strong>Ryan Leotti</strong></p>
+        </figure>
+
+        <figure>
+          <img
+            src="images/stephnie-profile.jpg"
+            alt="Portrait of Stephanie Ha"
+            width="180"
+            height="180"
+          >
+          <p><strong>Stephanie Ha</strong></p>
+        </figure>
+      </div>
+      <!--Button to view our projects-->
+      <a class="button-link" href="#projects">View our projects</a>
+    </section>
+
+
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About us</h2>
+
+      <div class="about-row">
+        <article class="about-card">
+          <h3>Ryan Leotti</h3>
+
+          <p>
+            I am an Information Technology student at UMass Boston.
+            My experience includes troubleshooting network connections
+            and supporting technical operations. I am developing my
+            skills in web development, scripting, and cloud computing
+            as I work toward a career in cloud engineering.
+          </p>
+        </article>
+
+        <article class="about-card">
+          <h3>Stephani Ha</h3>
+
+          <p>
+            Need Stephanie to fill in
+          </p>
+        </article>
+      </div>
+    </section>
+
+
+
+    <!-- Projects Section-->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <p>
+        These are me and Stephanies projects that we have worked on. 
+      </p>
+      
+      <!--This felt a bit tricky to figure out in HTML how to set up these buttons to later use in JS so I also used chatGPT for this secttion-->
+      <div class="filters" aria-label="Project categories">
+        <button
+          id="filter-all"
+          class="filter-button active"
+          type="button"
+          data-category="all"
+        >
+          All
+        </button>
+
+        <button
+          id="filter-web"
+          class="filter-button"
+          type="button"
+          data-category="Web"
+        >
+          Web
+        </button>
+
+        <button
+          id="filter-data"
+          class="filter-button"
+          type="button"
+          data-category="Data"
+        >
+          Data
+        </button>
+      </div>
+
+      <div id="project-container" class="project-row"></div>
+    </section>
+
+
+
+    <!--Skills Section-->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Network troubleshooting</li>
+
+        <!--Need to add Stephs skills-->
+      </ul>
+    </section>
+
+
+
+    <!-- Experience Section-->
+    <section id="experience">
+      <h2>Education and experience</h2>
+
+      <table>
+
+        <thead>
+          <tr>
+            <th scope="col">Where</th>
+            <th scope="col">Role or degree</th>
+            <th scope="col">Dates</th>
+            <th scope="col">What you did</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Ryan Leotti - UMass Boston</td>
+            <td>Information Technology student</td>
+            <td>2026-Present</td>
+            <td>
+              Study web development, scripting, and databases.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Ryan Leotti - Granite Telecommunications</td>
+            <td>NOC Level 1 Technician</td>
+            <td>April 2024-February 2026</td>
+            <td>
+              Troubleshot network equipment and connectivity issues.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Stephanie Ha - blank</td>
+            <td>blanke</td>
+            <td>blank</td>
+            <td>blank</td>
+          </tr>
+
+          <tr>
+            <td>Stephanie Ha</td>
+            <td>blank</td>
+            <td>blank</td>
+            <td>blank</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+
+
+    <!--Contact Form -->
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>Ryan Leotti: ryan.leotti001@umb.edu</p>
+      <p>Stephanie Ha: stephanie.ha001@umb.edu</p>
+
+      <p class="form-note">
+        Please contacts us for any information or job openings! (This is just a test form to  check entries and show a confirmation it des not actually send 
+        us an email.)
+      </p>
+
+      <!--novalidate is there to turn off the browsers validation of the form submission, since we will be checking with JS-->
+      <form id="contact-form" novalidate>
+
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name">
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+        </div>
+
+        <div class="form-field">
+          <div class="message-label">
+            <label for="message">Message</label>
+            <span id="message-counter">0/200</span>
+          </div>
+
+          <textarea id="message" name="message" rows="6" maxlength="200"></textarea>
+
+        </div>
+
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="thank-you" class="success hidden" role="status"></p>
+    </section>
+  </main>
+
+
+
+  <!--Footer-->
+  <footer>
+    <p>&copy; <span id="year"></span>Awesomecats - Ryan Leotti &amp; Stephanie Ha</p>
+
+    <a href="https://www.umb.edu/">UMass Boston</a>
+  </footer>
+
+</body>
+</html>

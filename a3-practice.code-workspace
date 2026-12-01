@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../a3-practice"
+		},
+		{
+			"path": "../a3-scratch"
+		},
+		{
+			"path": "../a3-build"
+		},
+		{
+			"path": "../a3-js"
+		},
+		{
+			"path": "../study-planner"
+		},
+		{
+			"path": "../study"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,464 @@
+/* Basic page styles*/
+
+/* Adding the boder box at the top as its very important, it makes an elements width include padding and boder, helpful for phones */
+* {
+  box-sizing: border-box;
+}
+
+/* This contains all visible contnet, setting the background, text color and font */
+body {
+  margin: 0;
+  background-color: #f3f6fb;
+  color: #1e293b;
+  font-family: Arial;
+  font-size: 16px;
+}
+
+/* This is added to also help with the phone display, prevents content from going past 1100px
+and mavgin auto helps center the main content*/
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* For each section, wanted it to have some room and have a nice dividing line*/
+section {
+  padding: 48px 0;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+/* Setting default color for the links and when hovering */
+a {
+  color: #1d4ed8;
+}
+
+a:hover {
+  color: #071851;
+  text-decoration-thickness: 3px;
+}
+
+
+/* I used chatGPT to fiure out how to make a nice looking button, and what to do for button:hover */
+button,
+.button-link {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 2px solid #1d4ed8;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+.button-link:hover {
+  border-color: #071851;
+  background-color: #071851;
+  color: #ffffff;
+}
+
+
+
+
+
+/* Header and navigation */
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #cbd5e1; /* Creates a nice line that seperates header from body */
+}
+
+/* I got most of this right but did use a bit of chatGPT to make sure i had the top 4 in nav right */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+
+
+/* I also wanted my links to look better and needed a nice way to do that so chatGPT helped here as well*/
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.nav-links a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* Home and profile images */
+
+/* When creating the HTML code we had chatGPT figure out how to make the circles*/
+
+#home {
+  text-align: center;
+}
+
+.studentprofile {
+  color: #1d4ed8;
+  font-weight: bold;
+}
+
+.intro {
+  max-width: 650px;
+  margin: 20px auto;
+  font-size: 20px;
+}
+
+.profiles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin: 28px 0;
+}
+
+
+figure {
+  margin: 10;
+}
+
+.profiles img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  border: 4px solid #1d4ed8;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+
+/* About section */
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.about-card {
+  flex: 1 1 300px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.about-card h3 {
+  margin-top: 0;
+}
+
+
+
+/* Project filters and cards */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.filter-button {
+  background-color: #ffffff;
+  color: #1d4ed8;
+}
+
+.filter-button.active {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  width: calc(50% - 12px);
+  min-width: 0;
+  min-height: 540px;
+  padding: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  border-radius: 6px;
+  background-color: #f3f6fb;
+  object-fit: contain;
+}
+
+.project-card h3 {
+  margin: 20px 0 12px;
+}
+
+.category-tag {
+  align-self: flex-start;
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-weight: bold;
+}
+
+/* Reserve equal space for either description or skills text. */
+
+.project-description {
+  height: 160px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+
+.project-card button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+/* Overall skills */
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  padding-left: 24px;
+}
+
+.skills-list li {
+  padding-right: 12px;
+}
+
+/* Education and experience */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background-color: #ffffff;
+}
+
+
+th, td {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background-color: #dbeafe;
+}
+
+
+
+/* Contact form */
+
+#contact p {
+  overflow-wrap: anywhere;
+}
+
+.form-note {
+  max-width: 650px;
+}
+
+form {
+  max-width: 650px;
+  margin-top: 24px;
+}
+
+.form-field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #64748b;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.message-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+/* Footer */
+
+footer {
+  padding: 28px 24px;
+  text-align: center;
+}
+
+
+
+
+/* Dark mode - couldnt really figure this one out, needed chatGPT for help*/
+
+body.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark header,
+body.dark .about-card,
+body.dark .project-card,
+body.dark table {
+  background-color: #1e293b;
+}
+
+body.dark a,
+body.dark .studentprofile {
+  color: #93c5fd;
+}
+
+body.dark a:hover {
+  color: #dbeafe;
+}
+
+body.dark .button-link {
+  color: #ffffff;
+}
+
+body.dark input,
+body.dark textarea {
+  border-color: #94a3b8;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark th,
+body.dark .category-tag {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+
+body.dark .filter-button {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+body.dark .filter-button.active,
+body.dark .filter-button:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+body.dark .error {
+  color: #fca5a5;
+}
+
+body.dark .success {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+
+
+
+/* Phone layout */
+
+@media (max-width: 600px) {
+  main {
+    padding: 0 16px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px 16px;
+  }
+
+  .brand {
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section {
+    padding: 36px 0;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .project-row {
+    flex-direction: column;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .about-card {
+    flex-basis: 100%;
+  }
+
+  th,
+  td {
+    padding: 8px 4px;
+  }
+}

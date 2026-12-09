@@ -388,6 +388,18 @@ textarea {
   gap: 16px;
 }
 
+/* Red message under a form field */
+.error {
+  color: #b00020;
+  min-height: 1.2em;
+  margin: 4px 0 0;
+}
+/* thank-you message */
+#thanks-message {
+  color: #0a6b2d;
+  font-weight: bold;
+}
+
 /* Footer */
 
 footer {

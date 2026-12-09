@@ -157,12 +157,12 @@
       <ul class="skills-list">
         <!--Ryans and Stephs Skills (at least 5)-->
         <li class="beginner">System Design</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>SQL</li>
-        <li>Python</li>
-        <li>Network troubleshooting</li>
+        <li class="intermediate">HTML</li>
+        <li class="intermediate">CSS</li>
+        <li class="intermediate">JavaScript</li>
+        <li class="intermediate">SQL</li>
+        <li class="intermediate">Python</li>
+        <li class="intermediate">Network troubleshooting</li>
         <li class="intermediate">Golang</li>
         <li class="intermediate">C/C++</li>
         <li class="intermediate">Operating Systems</li>
@@ -232,37 +232,33 @@
       <p>Stephanie Ha: stephanie.ha001@umb.edu</p>
 
       <p class="form-note">
-        Please contacts us for any information or job openings! (This is just a test form to  check entries and show a confirmation it des not actually send 
+        Please contacts us for any information or job openings! (This is just a test form to check entries and show a confirmation it does not actually send 
         us an email.)
       </p>
 
       <!--novalidate is there to turn off the browsers validation of the form submission, since we will be checking with JS-->
-      <form id="contact-form" novalidate>
-
+      <form id="contact-form">
         <div class="form-field">
           <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name">
+          <input id="name" name="name" type="text">
+          <p id="name-error" class="error"></p>
         </div>
-
         <div class="form-field">
           <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email">
+          <input id="email" name="email" type="email">
+          <p id="email-error" class="error"></p>
         </div>
-
         <div class="form-field">
           <div class="message-label">
             <label for="message">Message</label>
             <span id="message-counter">0/200</span>
           </div>
-
           <textarea id="message" name="message" rows="6" maxlength="200"></textarea>
-
+          <p id="message-error" class="error"></p>
         </div>
-
         <button type="submit">Send</button>
       </form>
-
-      <p id="thank-you" class="success hidden" role="status"></p>
+      <p id="thanks-message"></p>
     </section>
   </main>
 
